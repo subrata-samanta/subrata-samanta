@@ -5,31 +5,57 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subrata-samanta)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subrata-samanta/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@subrata-samanta)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tsbrta@gmail.com)
 
-🚀 AI &amp; ML engineer with 5+ years of experience specializing in **Large Language Models, Retrieval-Augmented Generation (RAG), graph-based AI, and financial machine learning**. I turn complex research into elegant, production-grade systems — from hybrid vector + graph retrieval pipelines to guardrailed LLM deployments.
+<table>
+<tr>
+<td valign="top" width="72%">
 
-Skilled in leveraging cutting-edge AI across the full ML lifecycle — research and prototyping through production deployment — with a strong focus on RAG architecture, agentic systems, and LLM fine-tuning. Always happy to talk AI, ML, or anything tech-related!
+🚀 **Senior Consultant – Data Science &amp; AI @ EY** | Microsoft Certified: Azure Data Scientist Associate
+
+AI &amp; ML engineer with **10+ years of IT experience** (7.5+ years hands-on in Data Science, Deep Learning &amp; Generative AI) across Banking, Healthcare, Energy, and Tax. I specialize in **LLMs, LangChain agents, RAG pipelines, and production-grade ML** — leading enterprise GenAI initiatives such as EY's *Sphere* AI-enabled Tax Co-Pilot system, and shipping fine-tuned, guardrailed LLM applications end to end.
+
+Skilled across the full ML lifecycle — statistical modeling, deep learning &amp; NLP, open-source LLM frameworks (Hugging Face, LangChain), and SOTA models (BERT, GPT, Llama) — from research and prototyping through Azure-based production deployment. Always happy to talk AI, ML, or anything tech-related!
+
+</td>
+<td valign="top" width="28%">
+<img src="assets/profile.jpg" width="220" alt="Subrata Samanta" />
+</td>
+</tr>
+</table>
 
 ---
 
 ### ⚡ Career Highlights
 
-- 🧠 5+ years of hands-on experience across classical ML, deep learning, NLP, and the current LLM/agentic AI era
-- 🔍 Deep expertise in **RAG** — hybrid vector + graph retrieval, FAISS, Qdrant, and Graph RAG for financial analysis
-- 🔗 Building **agentic, graph-based systems** with LangGraph — including a multi-agent AML/fraud detection pipeline
-- 🛠️ Fine-tuned LLMs (Phi-2) with **QLoRA** for parameter-efficient, domain-specific reasoning (clinical/medical use case)
-- 🛡️ Shipped guardrailed, production-grade LLM systems (NeMo Guardrails, Azure OpenAI, PII filtering) for regulated domains like banking
-- ⭐ 36+ public repositories and 35+ GitHub stars — top project (`RL-Self-Improving-RAG`) alone has earned 23 stars
-- 🌍 Cross-domain delivery: healthcare, FinTech, e-commerce, traffic forecasting, telecom, and NLP
+- 🧑‍💼 10+ years of IT experience (7.5+ years hands-on in Data Science &amp; AI) across Banking, Healthcare, Energy, and Tax
+- 🤖 Leading GenAI initiatives at EY — architected **Sphere**, an AI-enabled Tax Co-Pilot system, managing a team of 5 analysts building GenAI POCs with multi-agent orchestration (Chain of Thought &amp; Tree of Thought prompting)
+- 🔗 Built enterprise LangChain agent systems for compliance automation, tax-alert monitoring, code migration (SAS → PySpark, Postgres DBT → BigQuery DBT), and approval-engine automation — each cutting manual effort by 60–90%
+- 🧠 Hands-on with **Transformers, BERT, GPT, and Llama**; RAG, fine-tuning, Hugging Face, and Vector Databases for reliable LLM applications
+- 📊 Delivered predictive ML with measurable business impact — credit risk PD models (15% lower default rate), energy demand forecasting with LSTM (40% lower forecast error), delinquency prediction, and NLP-driven automation
+- 🎓 M.Tech in Data Science &amp; Engineering, BITS Pilani (CGPA 9.16/10)
+
+---
+
+### 💼 Experience
+
+| Company | Role | Duration |
+|---|---|---|
+| EY Global Delivery Services India LLP | Manager (Senior Consultant – Data Science &amp; AI) | Jan 2022 – Present |
+| Genpact India Pvt. Ltd | Assistant Manager | Mar 2021 – Jan 2022 |
+| PwC India Acceleration Center | Senior Associate | Jul 2018 – Mar 2021 |
+| TCS Analytics &amp; Insights | Senior Business Analyst | May 2018 – Jun 2018 |
+| Accenture Solutions | Analyst | Oct 2014 – May 2018 |
 
 ---
 
 ### ✅ Skills
 
-- **LLMs & Generative AI:** OpenAI GPT, Gemini, Phi-2, LangChain, LangGraph, QLoRA
-- **RAG & Search Systems:** Vector DBs, FAISS, Qdrant, Hybrid RAG, Graph RAG, CLIP
-- **Machine Learning:** scikit-learn, XGBoost, PyTorch, Prophet, Time Series, NLP
-- **Cloud & Infrastructure:** Azure OpenAI, Databricks, AWS, Docker, Python, SQL
+- **Languages:** Python, R, SQL
+- **LLMs &amp; Generative AI:** LangChain (agents &amp; RAG), LangGraph, Hugging Face, Transformers, BERT, GPT, Llama, Prompt Engineering (CoT/ToT), Fine-tuning (QLoRA)
+- **RAG &amp; Search Systems:** Vector Databases, Azure AI Search, FAISS, Qdrant, Hybrid RAG, Graph RAG
+- **Machine Learning &amp; Deep Learning:** scikit-learn, XGBoost, PyTorch, TensorFlow/Keras, LSTM, Time Series Forecasting, NLP
+- **Cloud &amp; MLOps:** Azure, Azure MLOps, Azure AI Search, Docker, FastAPI, CI/CD
 
 ---
 
@@ -37,6 +63,8 @@ Skilled in leveraging cutting-edge AI across the full ML lifecycle — research 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-2C7A3D?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
@@ -48,11 +76,36 @@ Skilled in leveraging cutting-edge AI across the full ML lifecycle — research 
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
-### 📝 Blog & Publications
+### 🎓 Certifications
+
+| Certification | Issuer |
+|---|---|
+| [Microsoft Certified: Azure Data Scientist Associate](https://www.credly.com/badges/56ccb396-113e-4f0b-83bd-ef5d3aa500a6/public_url) | Microsoft |
+| [dataiku Certified: ML Practitioner](https://verify.skilljar.com/c/sxb4hyznropx) | dataiku |
+| [IBM Data Science Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/XULZ942SMPNP) | IBM (Coursera) |
+| [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/DQVCGFA2ECXM) | deeplearning.ai |
+| [Natural Language Processing Specialization](https://www.coursera.org/account/accomplishments/specialization/GMSWUTBRA8D8) | deeplearning.ai |
+| [TensorFlow Developer Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/YP23398GS9CT) | Coursera |
+| [Business Transformation Through Machine Learning](https://tinyurl.com/yx94gcn8) | IIM Calcutta |
+| [R Programming](https://www.coursera.org/account/accomplishments/verify/PJZU672SJ3YY) | Johns Hopkins University |
+| [Databases and SQL for Data Science](https://www.coursera.org/account/accomplishments/verify/9BSBLY6F5TQM) | IBM |
+| BCS ISEB Certified Business Analyst Professional (License No. 00325319) | BCS |
+
+---
+
+### 📄 Academic Publications
+
+- [Liver Disease Detection: Evaluation of Machine Learning Algorithms Performances With Optimal Thresholds](https://www.igi-global.com/gateway/article/full-text-html/299956) — *International Journal of Healthcare Information Systems and Informatics (IJHISI)*
+- [Analysis of Machine Learning Algorithms for Email Classification Using NLP](https://easychair.org/publications/preprint/DsdS) — *IEEE International Conference on Computer, Electrical &amp; Communication Engineering*, Dec 2017
+
+---
+
+### 📝 Blog
 
 I write deep-dives on RAG, LLM fine-tuning, and agentic AI systems, published on Medium (via [Towards AI](https://pub.towardsai.net/)):
 
