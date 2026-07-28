@@ -52,6 +52,24 @@ Skilled in leveraging cutting-edge AI across the full ML lifecycle — research 
 
 ---
 
+### 📝 Blog & Publications
+
+I write deep-dives on RAG, LLM fine-tuning, and agentic AI systems, published on Medium (via [Towards AI](https://pub.towardsai.net/)):
+
+| No. | Article | Published | Topics |
+|---|---|---|---|
+| 1 | [Architecting State-of-the-Art Text-to-SQL Agents for Enterprise Complexity](https://pub.towardsai.net/architecting-state-of-the-art-text-to-sql-agents-for-enterprise-complexity-629c5c5197b8) | Dec 14, 2025 | LLM, Machine Learning, GenAI |
+| 2 | [Building a Fully Self-Healing RAG System](https://pub.towardsai.net/building-a-fully-self-healing-rag-system-ec21b2028809) | Nov 30, 2025 | Deep Learning, LLM, RAG |
+| 3 | [Hybrid Graph RAG: Harnessing Graph and Vector for Financial Analysis](https://pub.towardsai.net/hybrid-graph-rag-harnessing-graph-and-vector-for-financial-analysis-72c3a9f1a09d) | May 1, 2025 | Graph Database, NLP, Machine Learning |
+| 4 | [Building a Self-Improving RAG System with Reinforcement Learning](https://pub.towardsai.net/building-a-self-improving-rag-system-with-reinforcement-learning-dbf51df5a966) | Apr 28, 2025 | NLP, LLMs, Reinforcement Learning |
+| 5 | [Fine-Tuning Phi-2 for Medical Reasoning with QLoRA](https://pub.towardsai.net/fine-tuning-phi-2-for-medical-reasoning-with-qlora-72143a67b017) | Apr 23, 2025 | Fine-Tuning, LLM, Healthcare |
+| 6 | [Decoding Money Laundering: LangGraph's Multi-Agent Blueprint](https://pub.towardsai.net/decoding-money-laundering-langgraphs-multi-agent-blueprint-699e4b541083) | Mar 27, 2025 | Multi-Agent Systems, LangGraph, Data Science |
+| 7 | [Guardrails to Ensuring Safe and Relevant AI Interactions](https://pub.towardsai.net/guardrails-to-ensuring-safe-and-relevant-ai-interactions-from-prompt-based-filtering-to-advanced-8bf37804347a) | Mar 24, 2025 | LangChain, Gen AI for Business, OpenAI |
+
+📚 Read more on [Medium](https://medium.com/@subrata-samanta)
+
+---
+
 ### 🚀 Projects
 
 | No. | Repo | Description | Category |
